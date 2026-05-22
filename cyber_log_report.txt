@@ -1,0 +1,51 @@
+
+===== CYBER THREAT LOG REPORT =====
+Name: hannahle
+Handle: laboon-x
+Start Time: 2026-05-22 12:52:44.539186
+End Time: 2026-05-22 12:53:20.994120
+Duration (minutes): 0.61
+Score: 3/10
+Rating: BEGINNER
+---- Threat Logs ----
+Threat: SSH Brute Force Attack
+CRITICAL: Ransomware activity suspected via
+ALERT: Failed login attempt detected from 192.168.1.225 on port
+-------------------
+Threat: SMB Ransomware Attack
+WARNING: Multiple authentication failures for service
+WARNING: Multiple authentication failures for service
+-------------------
+Threat: RDP Brute Force Attack
+WARNING: Multiple authentication failures for service
+NOTICE: Suspicious traffic pattern detected targeting port 
+-------------------
+Threat: MySQL Data Theft
+CRITICAL: Ransomware activity suspected via
+ALERT: Possible brute force attempt detected
+-------------------
+Threat: DNS Amplification DDoS
+WARNING: Multiple authentication failures for service
+WARNING: Multiple authentication failures for service
+-------------------
+Threat: HTTPS Web Exploit
+ALERT: Possible brute force attempt detected
+NOTICE: Suspicious traffic pattern detected targeting port 
+-------------------
+Threat: POP3 Credential Sniffing
+ALERT: Possible brute force attempt detected
+ALERT: Failed login attempt detected from 192.168.1.99 on port
+-------------------
+Threat: FTP Credential Sniffing
+ALERT: Possible brute force attempt detected
+NOTICE: Suspicious traffic pattern detected targeting port 
+-------------------
+Threat: Telnet Credential Theft
+ALERT: Possible brute force attempt detected
+CRITICAL: Ransomware activity suspected via
+-------------------
+Threat: Proxy Web Exploit
+ALERT: Possible brute force attempt detected
+CRITICAL: Ransomware activity suspected via
+-------------------
+===================================
